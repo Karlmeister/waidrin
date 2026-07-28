@@ -82,7 +82,7 @@ export default function MainMenu() {
         <DropdownMenu.Separator />
         
         <DropdownMenu.Item
-          onClick={() => window.open("https://github.com/p-e-w/waidrin/issues", "_blank", "noopener,noreferrer")}
+          onClick={() => window.open("https://github.com/Karlmeister/waidrin/issues", "_blank", "noopener,noreferrer")}
         >
           <Text size="5">Report a bug</Text>
         </DropdownMenu.Item>

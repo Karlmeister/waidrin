@@ -13,11 +13,9 @@ with its own beautiful React-based frontend that is co-evolving with the engine
 to drive development forward. The frontend features AI-generated artwork
 that adds flavor and atmosphere to text-first storytelling.
 
-At each turn, the player is presented with a choice of multiple AI-suggested actions,
-but they can also provide a different action as freeform text. This blends a classic
-CYOA experience with the limitless freedom of generative AI. It's an RPG unlike
-any other.
+## Origin
 
+This is a fork of [thomas9120/waidrin](https://github.com/thomas9120/waidrin), which itself was forked from [p-e-w/waidrin](https://github.com/p-e-w/waidrin). Both upstream repositories have been inactive for some months. This project builds upon the foundational work of both.
 
 ## Main story interface
 
@@ -46,7 +44,7 @@ base choices. The player has the option to override those generated attributes.
 Make sure you have Git and Node.js installed, then run the following commands:
 
 ```
-git clone https://github.com/p-e-w/waidrin.git
+git clone https://github.com/Karlmeister/waidrin.git
 cd waidrin
 npm ci --ignore-scripts
 npm run build
