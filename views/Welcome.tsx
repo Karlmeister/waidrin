@@ -48,7 +48,7 @@ export default function Welcome({ onNext, onBack }: { onNext?: () => void; onBac
       <Box mb="5">
         <Text size="6" color="mint">
           Waidrin needs your help! If you enjoy using Waidrin, and want to contribute to the project to make it even
-          better, please <Link href="https://github.com/p-e-w/waidrin/issues">file an issue</Link> describing your idea,
+          better, please <Link href="https://github.com/Karlmeister/waidrin/issues">file an issue</Link> describing your idea,
           or, even better, open a pull request.
         </Text>
       </Box>
